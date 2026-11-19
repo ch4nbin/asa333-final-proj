@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paths to America</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Title + family select -->
+  <section id="title-screen" class="screen">
+    <h1>Paths to America</h1>
+    <p class="subtitle">Choose a family and follow their journey.</p>
+    <div id="family-list" class="family-list"></div>
+  </section>
+
+  <!-- The story "book" -->
+  <section id="book-screen" class="screen hidden">
+    <header class="hud">
+      <span id="hud-family"></span>
+      <span id="hud-money"></span>
+    </header>
+
+    <article class="book">
+      <div class="page page-left">
+        <img id="scene-image" alt="">
+      </div>
+      <div class="page page-right">
+        <p id="scene-text"></p>
+        <div id="choices" class="choices"></div>
+      </div>
+    </article>
+  </section>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
