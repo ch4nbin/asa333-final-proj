@@ -6,14 +6,14 @@ export function createState(story) {
     nodeId: story.start,
     money: story.startingMoney ?? 0,
     flags: {},
-    history: [], // node ids visited, for a recap at the end
+    history: [],
   };
 }
 
 export function applyChoice(state, choice) {
   if (choice.money) state.money += choice.money;
   if (choice.flags) Object.assign(state.flags, choice.flags);
-  state.history.push(state.nodeId);
+  state.history.push(choice);
   state.nodeId = choice.to;
 }
 

@@ -3,34 +3,91 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4edde">
   <title>Paths to America</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Title + family select -->
-  <section id="title-screen" class="screen">
-    <h1>Paths to America</h1>
-    <p class="subtitle">Choose a family and follow their journey.</p>
-    <div id="family-list" class="family-list"></div>
-  </section>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./">Paths to America</a>
+      <button class="text-button" id="show-map" type="button">Story map</button>
+    </div>
+  </header>
 
-  <!-- The story "book" -->
-  <section id="book-screen" class="screen hidden">
-    <header class="hud">
-      <span id="hud-family"></span>
-      <span id="hud-money"></span>
-    </header>
+  <main class="shell">
+    <section id="title-screen">
+      <div class="cover">
+        <div class="cover-copy">
+          <h1>Paths to <span>America</span></h1>
+          <p>Two families make difficult choices about work, home, and staying together</p>
+        </div>
+        <figure class="cover-art">
+          <img src="assets/images/popup-cover.png" width="1280" height="853" alt="An open pop-up book with a golden road connecting folded-paper Seoul rooftops and Seattle’s Space Needle." fetchpriority="high">
+        </figure>
+      </div>
 
-    <article class="book">
-      <div class="page page-left">
-        <img id="scene-image" alt="">
+      <section class="family-section" aria-labelledby="family-heading">
+        <h2 id="family-heading">Choose a family</h2>
+        <div id="family-list" class="family-list"></div>
+      </section>
+    </section>
+
+    <section id="book-screen" hidden>
+      <div class="story-toolbar">
+        <button class="text-button ribbon-link" id="back-to-families" type="button">Back to families</button>
+        <div class="savings" role="status" aria-atomic="true">
+          Family savings <span id="hud-money"></span>
+        </div>
       </div>
-      <div class="page page-right">
-        <p id="scene-text"></p>
-        <div id="choices" class="choices"></div>
+      <article class="story-book">
+        <figure class="story-art">
+          <img id="scene-image" alt="">
+          <figcaption id="hud-route"></figcaption>
+        </figure>
+        <div class="story-page">
+          <p class="chapter-name" id="hud-family"></p>
+          <h1 id="scene-title" tabindex="-1"></h1>
+          <p id="scene-text"></p>
+          <p id="ending-note" class="ending-note" hidden></p>
+          <div id="choices" class="choices"></div>
+        </div>
+      </article>
+
+      <section class="ending-breakdown" id="ending-breakdown" aria-labelledby="breakdown-heading" hidden>
+        <h2 id="breakdown-heading" tabindex="-1">What shaped this ending?</h2>
+        <div class="breakdown-columns">
+          <div>
+            <h3>Your choices</h3>
+            <ol id="ending-choices"></ol>
+            <p class="ending-savings" id="ending-savings"></p>
+          </div>
+          <div>
+            <h3 id="ending-concept"></h3>
+            <p id="ending-explanation"></p>
+            <a class="course-link" href="https://effroncenter.princeton.edu/courses/fall-2026/asia-motion-migration-displacement-and-diaspora">Connect to ASA 333: Asia in Motion</a>
+          </div>
+        </div>
+        <div class="ending-sources">
+          <h3>Sources and how they inform the story</h3>
+          <ul id="source-list"></ul>
+          <p class="source-context">The decisions and savings shown here are part of the game. The sources explain the rules and circumstances that inspired them.</p>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="story-map" aria-labelledby="map-heading">
+    <div class="map-heading">
+      <div>
+        <h2 id="map-heading">Story map</h2>
+        <p id="map-total"></p>
       </div>
-    </article>
-  </section>
+      <form method="dialog"><button class="text-button" autofocus>Close</button></form>
+    </div>
+    <p>Some choices depend on how much the family has saved.</p>
+    <div id="map-families"></div>
+  </dialog>
 
   <script type="module" src="js/main.js"></script>
 </body>
