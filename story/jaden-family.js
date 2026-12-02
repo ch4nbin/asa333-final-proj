@@ -6,13 +6,13 @@ export default {
   route: 'Los Angeles → Seattle',
   blurb: 'A career change tests how much one paycheck can support across two countries.',
   image: 'assets/images/jaden.jpg',
-  imageAlt: 'An Indian family of four unpacks in a Seattle apartment, with the Space Needle beyond the window.',
+  imageAlt: 'Jaden, his younger brother, and their parents unpack in their Seattle apartment, with the Space Needle beyond the window.',
   startingMoney: 9800,
   start: 'boxes',
   nodes: {
     boxes: {
       title: 'Boxes in Seattle',
-      text: 'Both children in Jaden’s family were born in Los Angeles. After Jaden turns eight, the family moves to Seattle, where Dad works in electronics. Mom looks after the children and has no paid job. Every month, part of Dad’s paycheck goes to relatives in India. On their first rainy night, Dad sets his laptop on a moving box and looks up how to become a software engineer.',
+      text: 'Jaden and his younger brother were both born in Los Angeles. After Jaden turns eight, the family moves to Seattle, where Dad works in electronics. Mom looks after the boys and has no paid job. Every month, part of Dad’s paycheck goes to relatives in India. On their first rainy night, Dad sets his laptop on a moving box and looks up how to become a software engineer.',
       choices: [
         { text: 'Pay for an evening coding course', to: 'call', money: -2800 },
         { text: 'Study at home while keeping the electronics job', to: 'call' },

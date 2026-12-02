@@ -29,7 +29,7 @@ Possible branches:
 ## Jaden's family (India)
 
 Dad employed, switching from electronics to software engineering, supporting extended family in India.
-Mom not employed. Both kids born in Los Angeles (U.S. citizens); moved to Seattle after the older son turned 8.
+Mom not employed. Jaden and his younger brother were both born in Los Angeles (U.S. citizens). The family moved to Seattle after Jaden turned 8.
 
 Topics to research:
 - Dad's and Mom's immigration status — work visa? what happens when changing jobs/careers?
